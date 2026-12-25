@@ -5,13 +5,13 @@
     src/main.jsx      Pages: home, submit, private secret, about, privacy
     src/Admin.jsx     Admin login and dashboard
     src/styles.css    Theme and animations
-    index.html, vite.config.js, package.json, .env.example
+    index.html, vite.config.js, package.json, .env
 
 ## Run on your computer
 1. Install Node.js (LTS) from nodejs.org.
 2. In MongoDB Atlas, create a free cluster and a database user. Under Network Access add your IP.
    Copy the connection string (Connect > Drivers).
-3. Copy `.env.example` to `.env` and fill in every value.
+3. Copy `.env` to `.env` and fill in every value.
 4. `npm install`, then `npm run build`, then `npm start`.
 5. Open http://localhost:5000 (admin: http://localhost:5000/admin).
 
